@@ -130,7 +130,7 @@ const PORTFOLIO_DATA = {
         { name: "System Architecture", status: "completed" },
         { name: "Figma Prototype", status: "completed" },
         { name: "Implementation", status: "completed" },
-        { name: "Testing & Validation", status: "completed },
+        { name: "Testing & Validation", status: "completed" },
         { name: "Release & Evaluation(local + Web)", status: "completed" },
       ],
     },
