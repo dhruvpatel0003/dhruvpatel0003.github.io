@@ -302,7 +302,8 @@ const PORTFOLIO_DATA = {
         "Grafana",
         "Celery",
         "Figma",
-        "Ollama"
+        "Ollama",
+        "Claude"
       ]
     }
   ],
