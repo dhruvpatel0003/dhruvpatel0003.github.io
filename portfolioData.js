@@ -158,15 +158,15 @@ const PORTFOLIO_DATA = {
         },
         {
           "name": "Text Placement & Brand Profiles",
-          "status": "in-progress"
+          "status": "completed"
         },
         {
           "name": "Optional Local / API AI Integration",
-          "status": "not-started"
+          "status": "completed"
         },
         {
           "name": "End-to-End Testing & Release",
-          "status": "not-started"
+          "status": "completed"
         }
       ]
     },
